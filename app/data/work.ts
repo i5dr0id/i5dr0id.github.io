@@ -71,6 +71,57 @@ export const work: CaseStudy[] = [
     featured: true,
   },
   {
+    slug: 'crochet',
+    title: 'Two shops online, from the logo to the checkout',
+    client: 'CrochetKids NG and Crochet Shop NG',
+    year: '2026',
+    role: 'Founder and engineer, everything',
+    deck: 'Brand, two websites, an owner dashboard and a design-your-own customiser with WhatsApp, email and Paystack checkout for two handmade-crochet brands, on Cloudflare Workers.',
+    stack: ['Cloudflare Workers', 'Workers KV', 'D1', 'HTMLRewriter', 'JavaScript', 'SVG', 'Paystack', 'Resend', 'Zoho Mail', 'Python', 'ImageMagick', 'ffmpeg', 'Headless Chrome'],
+    link: { label: 'crochetkids.ng', href: 'https://crochetkids.ng' },
+    diff: {
+      header: 'how the shops sold',
+      lines: [
+        ['-', 'photos on a phone, home location hidden in every file'],
+        ['-', 'orders and prices negotiated one chat at a time'],
+        ['+', 'crochetkids.ng and crochetshop.ng, an owner dashboard, Google profiles'],
+        ['+', 'customers design their own piece and send the order in one tap'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Context',
+        paragraphs: [
+          'A Nigerian handmade-crochet business with two brands: one for babies and kids, one for adults, with customers across Nigeria and in Ghana, the UK and the US. Everything is made to order and was sold by sending photos on WhatsApp. I built the whole online side: brand, websites, ordering, email, search and the tooling behind them.',
+        ],
+      },
+      {
+        heading: 'What I built',
+        paragraphs: [],
+        bullets: [
+          'Two phone-first websites on Cloudflare Workers, moved from Vercel, deployed on every push. The gallery is rendered at the edge from KV with HTMLRewriter, so the owner’s edits go live without a deploy, under a strict Content Security Policy.',
+          'An owner dashboard shared by both brands: passwordless login with 8-digit email codes tied to the requesting browser, HMAC-signed sessions with idle and absolute expiry, rate limits counted from a D1 security log, alert emails, version history, and photos re-drawn in the browser to strip GPS and EXIF before upload.',
+          'A design-your-own customiser: pick the item, yarn, colours and size, and a procedurally drawn SVG garment changes as you tap, with yarn textures, sizes drawn to scale and live prices. Name blankets rotate example names balanced across Nigerian ethnic groups and religions, with letter limits and per-letter pricing by blanket size.',
+          'Checkout that works before the business could take card payments: orders go to the owner on WhatsApp or by email, then Paystack switches on with one secret, with HMAC-SHA512 webhook verification, private order links and unpaid orders that expire after 30 days.',
+          'The brand: a generator for the woven-yarn logo mark, full brand kits, a design system and a banner maker, plus a pipeline that sorted 927 photos and videos and watermarked 880 of them with the location data removed.',
+        ],
+      },
+      {
+        heading: 'How',
+        paragraphs: [
+          'No frameworks on the front: plain JavaScript and SVG keep the pages small for phones on mobile data. Every price is recalculated on the server, and I tested the checkout against tampered baskets, impossible sizes, injected names and forged webhooks before it went live. New features went onto a branch and were tested on a local Worker first. The customiser code was then made brand-neutral, so both sites run identical files, and the adult shop gained quoted shipping for customers abroad.',
+        ],
+      },
+      {
+        heading: 'Outcome',
+        paragraphs: [
+          'Both shops are live with their own brands, Google Business Profiles, email on their domains, terms, refund and privacy pages, and a checkout that turns a design into an order. The same pieces are now the starting kit for LaunchBox, a studio I am setting up to do this for other small businesses.',
+        ],
+      },
+    ],
+    featured: true,
+  },
+  {
     slug: 'papershift',
     title: 'Absence and shift planning for 10,000 people a day',
     client: 'Papershift GmbH',
@@ -334,6 +385,8 @@ export const work: CaseStudy[] = [
 
 /** Smaller pieces that get a line, not a page. */
 export const moreWork: { name: string; text: string; href?: string }[] = [
+  { name: 'LaunchBox', text: 'A studio in formation that packages the crochet work for other small Nigerian businesses: brand, website, Google, social media and ordering as fixed "business-in-a-box" packages, with playbooks and a do-it-yourself ebook.' },
+  { name: 'Crochet Shop NG', text: 'The adult sister shop to CrochetKids NG, on the same codebase: adult sizes, quoted international shipping.', href: 'https://crochetshop.ng' },
   { name: 'Outfit.ng', text: 'Nigerian fashion marketplace: a Nuxt 2 PWA storefront with Paystack, a Vuetify admin, an Express and MongoDB API, and a Sharp-based media service.', href: 'https://outfit.ng' },
   { name: 'Halogen Group', text: 'Corporate site for West Africa’s largest integrated security provider, with an interactive coverage map. Next.js.' },
   { name: 'Toviri admin', text: 'Admin dashboard for a travel-tech platform: users, trips, live SOS alerts, subscriptions. Next.js, TanStack, Zustand.' },

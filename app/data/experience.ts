@@ -10,6 +10,16 @@ export interface Role {
 
 export const experience: Role[] = [
   {
+    company: 'CrochetKids NG and Crochet Shop NG',
+    title: 'Founder and engineer',
+    period: '2026 to present',
+    start: 2026,
+    where: 'Handmade crochet for kids and adults, Nigeria',
+    summary:
+      'My own business: two brands, two websites on Cloudflare Workers, an owner dashboard, a design-your-own customiser with WhatsApp, email and Paystack checkout, and the brand and media tooling behind them.',
+    work: 'crochet',
+  },
+  {
     company: 'Brails',
     title: 'Full-stack software engineer, contract',
     period: 'Jan to Jun 2026',
