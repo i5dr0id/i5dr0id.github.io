@@ -46,7 +46,8 @@ const featured = work.filter((w) => w.featured)
       <h3 class="mt-10 text-lg font-medium">Also</h3>
       <ul class="mt-3 list-none p-0 grid gap-3 sm:grid-cols-2">
         <li v-for="m in moreWork" :key="m.name" class="text-sm">
-          <a v-if="m.href" :href="m.href" target="_blank" rel="noopener" class="font-medium">{{ m.name }}</a>
+          <NuxtLink v-if="m.page" :to="`/work/${m.page}`" class="font-medium">{{ m.name }}</NuxtLink>
+          <a v-else-if="m.href" :href="m.href" target="_blank" rel="noopener" class="font-medium">{{ m.name }}</a>
           <span v-else class="font-medium">{{ m.name }}</span>
           <span class="text-muted"> — {{ m.text }}</span>
         </li>
