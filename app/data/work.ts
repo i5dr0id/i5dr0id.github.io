@@ -157,6 +157,10 @@ export const work: CaseStudy[] = [
     deck: 'A component library, a TypeScript migration and two product modules built end to end on a German workforce-management platform.',
     stack: ['Vue 2.6', 'TypeScript', 'Composition API', 'Vuex', 'Vue I18n', 'Buefy', 'Tailwind', 'Mobiscroll', 'Jest', 'Storybook', 'Chromatic', 'Sentry', 'Rails API'],
     link: { label: 'papershift.com', href: 'https://www.papershift.com/en' },
+    shots: [
+      { src: '/work/papershift/absence-add-form.webp', device: 'desktop', alt: 'Add Absence modal with an employee picked through search, absence type Training, a quick-range list (Today, Tomorrow, Until Friday, Next Week) next to a month date picker with 21 to 27 December selected, and an auto-calculated 5 days and 40 hours.', caption: 'Creating an absence: employee search, date-range presets and automatic day and hour calculation.' },
+      { src: '/work/papershift/absence-overlap-dialog.webp', device: 'desktop', alt: 'Overlap of absences dialog comparing the new Training absence (21 to 27 Dec) with the employee\'s existing unconfirmed vacation (14 to 24 Dec), with a warning that they overlap.', caption: 'Overlap detection: the form checks the API for clashes before saving and shows them side by side.' },
+    ],
     diff: {
       header: 'a Vue 2.6 product with 10,000+ daily active users',
       lines: [
