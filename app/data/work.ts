@@ -576,6 +576,51 @@ export const work: CaseStudy[] = [
     ],
     featured: false,
   },
+  {
+    slug: 'spicy-pickle',
+    title: 'Ordering salads and juices from a phone, in 2018',
+    client: 'Spicy Pickle Food & Beverages',
+    year: '2018',
+    role: 'Frontend engineer, at AlgoStacks',
+    deck: 'A mobile-first progressive web app for a Lagos salad and juice kitchen: photo menus, a persistent cart and checkout, also packaged as a Cordova app.',
+    stack: ['Vue 2.5', 'Quasar 0.17', 'Vuex', 'Vue Router', 'axios', 'vue-i18n', 'Workbox', 'Cordova', 'Express'],
+    shots: [
+      { src: '/work/spicy-pickle/desktop-home.webp', device: 'desktop', alt: 'Spicy Pickle web app home screen on desktop with a dark navigation drawer and food photo tiles for Meal of the Day, Breakfast, Lunch and Juice', caption: 'Home: photo-tile categories with a side drawer for menu, offers, cart, orders and account.' },
+      { src: '/work/spicy-pickle/phone-home.webp', device: 'phone', alt: 'Spicy Pickle PWA home on a phone showing Meal of the Day, Breakfast, Lunch, Juice, Salads Main and Soup tiles', caption: 'Mobile-first PWA home with tappable meal categories.' },
+      { src: '/work/spicy-pickle/phone-juice-menu.webp', device: 'phone', alt: 'Juice category menu on a phone listing juices with naira prices and Add to cart and Buy now buttons', caption: 'Category menu with prices, ratings and one-tap Add to cart / Buy now.' },
+      { src: '/work/spicy-pickle/phone-cart.webp', device: 'phone', alt: 'Shopping cart modal on a phone with four juices, quantity controls and a 5,400 naira total with a Check Out button', caption: 'Cart modal with quantity controls, running total and checkout (sample data).' },
+    ],
+    diff: {
+      header: 'ordering from the kitchen',
+      lines: [
+        [' ', 'a menu of salads, meals, juices and parfaits'],
+        ['+', 'a PWA that installs to the home screen and works on slow connections'],
+        ['+', 'category menus in naira, a cart that remembers you, Buy now, and checkout'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Context',
+        paragraphs: ['Spicy Pickle is a Nigerian kitchen selling salads, meals, juices, parfaits and fruit. They wanted customers to browse the menu and order from a phone without installing anything from a store.'],
+      },
+      {
+        heading: 'What I built',
+        paragraphs: ['All 28 commits, September to December 2018.'],
+        bullets: [
+          'A Quasar PWA with a photo-tile home: meal of the day, breakfast, lunch, juice, salads, soup, fruit and parfait.',
+          'Category menus with prices and ratings, product pages with recently viewed items, offers and a weekly meal-of-the-day schedule.',
+          'A cart kept in Vuex and local storage, with quantity controls, an order summary, Buy now and checkout.',
+          'Login, registration, password recovery and an account area behind a route guard, against the kitchen’s REST API.',
+          'A Workbox service worker for offline caching, a Cordova build for app stores, and an Express server for hosting.',
+        ],
+      },
+      {
+        heading: 'Outcome',
+        paragraphs: ['The screenshots are the 2018 production build served locally against a mock menu, since the original API is no longer running.'],
+      },
+    ],
+    featured: false,
+  },
 ]
 
 /** Smaller pieces that get a line, not a page. */
@@ -591,5 +636,6 @@ export const moreWork: { name: string; text: string; href?: string; page?: strin
   { name: 'ComicPad', text: 'AI comic creation and reading: text-to-comic generation, a storyboard editor, sharing and paid tiers. Next.js, Prisma, Stripe.', page: 'comicpad' },
   { name: 'Blazesoft Studio', text: 'Figma-driven company site with a contact-form mail API. Next.js 15.', href: 'https://blazesoftstudio.com', page: 'blazesoft' },
   { name: 'Enthronement Assembly', text: 'Church website with ministries, messages, giving and a member portal.', href: 'https://enthronementassembly.org' },
+  { name: 'Spicy Pickle', text: 'A 2018 progressive web app for a Lagos salad and juice kitchen: photo menus, cart and checkout. Vue, Quasar, Workbox, Cordova.', page: 'spicy-pickle' },
   { name: 'Kafene', text: 'Customer, merchant and admin dashboards for a New York lease-to-own financing platform, in partnership through Enyata. Nuxt, Vuetify, Aurelia.' },
 ]
