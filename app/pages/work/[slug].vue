@@ -8,6 +8,8 @@ if (!item) throw createError({ statusCode: 404, statusMessage: 'No such case stu
 
 const i = work.indexOf(item)
 const next = work[(i + 1) % work.length]!
+const desktopShots = (item.shots ?? []).filter((s) => s.device === 'desktop')
+const phoneShots = (item.shots ?? []).filter((s) => s.device === 'phone')
 
 useSeoMeta({
   title: item.title,
@@ -27,6 +29,19 @@ useSeoMeta({
     <div class="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
       <div>
         <DiffBlock :hunks="[item.diff]" />
+
+        <section v-if="item.shots?.length" class="mt-10" aria-label="Screenshots">
+          <figure v-for="s in desktopShots" :key="s.src" class="mt-6 first:mt-0">
+            <img :src="s.src" :alt="s.alt" width="1440" height="900" loading="lazy" decoding="async" class="w-full h-auto rounded-lg border border-rule">
+            <figcaption v-if="s.caption" class="mt-2 text-sm text-muted">{{ s.caption }}</figcaption>
+          </figure>
+          <div v-if="phoneShots.length" class="mt-6 grid gap-4" :class="phoneShots.length > 1 ? 'grid-cols-2 sm:grid-cols-3' : 'grid-cols-2'">
+            <figure v-for="s in phoneShots" :key="s.src">
+              <img :src="s.src" :alt="s.alt" width="585" height="1266" loading="lazy" decoding="async" class="w-full h-auto rounded-xl border border-rule">
+              <figcaption v-if="s.caption" class="mt-2 text-sm text-muted">{{ s.caption }}</figcaption>
+            </figure>
+          </div>
+        </section>
 
         <section v-for="s in item.sections" :key="s.heading" class="mt-10">
           <h2 class="text-xl font-semibold">{{ s.heading }}</h2>

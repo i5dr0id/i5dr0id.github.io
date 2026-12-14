@@ -1,5 +1,12 @@
 export type DiffLine = readonly [sign: '+' | '-' | ' ', text: string]
 
+export interface Shot {
+  src: string
+  alt: string
+  device: 'desktop' | 'phone'
+  caption?: string
+}
+
 export interface CaseStudy {
   slug: string
   title: string
@@ -9,6 +16,7 @@ export interface CaseStudy {
   deck: string // one line for the list
   stack: string[]
   link?: { label: string; href: string }
+  shots?: Shot[] // screenshots shown on the case-study page; files live in public/work/<slug>/
   diff: { header: string; lines: DiffLine[] }
   sections: { heading: string; paragraphs: string[]; bullets?: string[] }[]
   featured: boolean
@@ -79,6 +87,14 @@ export const work: CaseStudy[] = [
     deck: 'Brand, two websites, an owner dashboard and a design-your-own customiser with WhatsApp, email and Paystack checkout for two handmade-crochet brands, on Cloudflare Workers.',
     stack: ['Cloudflare Workers', 'Workers KV', 'D1', 'HTMLRewriter', 'JavaScript', 'SVG', 'Paystack', 'Resend', 'Zoho Mail', 'Python', 'ImageMagick', 'ffmpeg', 'Headless Chrome'],
     link: { label: 'crochetkids.ng', href: 'https://crochetkids.ng' },
+    shots: [
+      { src: '/work/crochet/kids-desktop.webp', device: 'desktop', alt: 'The crochetkids.ng home page on a desktop, with crochet cardigans, hats and booties', caption: 'crochetkids.ng: the home page' },
+      { src: '/work/crochet/kids-design-desktop.webp', device: 'desktop', alt: 'The design-your-own section: a drawn name blanket, item choices, yarns and a live price', caption: 'Design your own: the drawing, options and price update as you choose' },
+      { src: '/work/crochet/shop-desktop.webp', device: 'desktop', alt: 'The crochetshop.ng home page in wine and gold, with crocheted tops on mannequins', caption: 'crochetshop.ng: the adult brand on the same platform' },
+      { src: '/work/crochet/kids-phone.webp', device: 'phone', alt: 'crochetkids.ng on a phone, with the app-style bottom bar', caption: 'Phone first, with an app-style tab bar' },
+      { src: '/work/crochet/kids-design-phone.webp', device: 'phone', alt: 'The customiser on a phone, with the drawing and price pinned at the top', caption: 'The preview stays pinned while you choose' },
+      { src: '/work/crochet/shop-phone.webp', device: 'phone', alt: 'crochetshop.ng on a phone', caption: 'Crochet Shop NG on a phone' },
+    ],
     diff: {
       header: 'how the shops sold',
       lines: [
@@ -349,6 +365,10 @@ export const work: CaseStudy[] = [
     deck: 'Marketing site, CMS, a free 4K drone-footage library, a merch store with Paystack checkout and a protected quote form, on Next.js and Sanity.',
     stack: ['Next.js', 'App Router', 'TypeScript', 'Tailwind v4', 'Motion', 'Sanity', 'React Hook Form', 'Zod', 'Resend', 'Paystack', 'Cloudflare R2', 'Cloudflare Turnstile', 'GA4', 'Lenis', 'Vercel'],
     link: { label: 'cutnjoin.vercel.app', href: 'https://cutnjoin.vercel.app' },
+    shots: [
+      { src: '/work/cutnjoin/desktop.webp', device: 'desktop', alt: 'The CUT&JOIN Studios home page on a desktop', caption: 'cutnjoin.vercel.app: the home page' },
+      { src: '/work/cutnjoin/phone.webp', device: 'phone', alt: 'The CUT&JOIN Studios home page on a phone', caption: 'On a phone' },
+    ],
     diff: {
       header: 'what a studio website has to do',
       lines: [
