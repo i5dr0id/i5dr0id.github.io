@@ -387,6 +387,9 @@ export const work: CaseStudy[] = [
 export const moreWork: { name: string; text: string; href?: string }[] = [
   { name: 'LaunchBox', text: 'A studio in formation that packages the crochet work for other small Nigerian businesses: brand, website, Google, social media and ordering as fixed "business-in-a-box" packages, with playbooks and a do-it-yourself ebook.' },
   { name: 'Crochet Shop NG', text: 'The adult sister shop to CrochetKids NG, on the same codebase: adult sizes, quoted international shipping.', href: 'https://crochetshop.ng' },
+  { name: 'Sieve', text: 'An auditable automated crypto trading engine: 13 risk checks, a rules judge, mechanical exits, daily loss limits and a live dashboard. Python, later ported to Rust.', href: 'https://github.com/i5dr0id/sieve' },
+  { name: 'webOS TV toolkit', text: 'Open-source tools for rooted LG webOS TVs: a DLNA media server, native exFAT USB support, a USB media browser and a Swift remote.', href: 'https://github.com/i5dr0id/webos5' },
+  { name: 'macOS utilities', text: 'Small Swift apps: ntfsremount makes NTFS drives writeable in Finder, Wally plays video wallpapers, UpDown shows internet status in the menu bar.', href: 'https://github.com/i5dr0id/ntfsremount' },
   { name: 'Outfit.ng', text: 'Nigerian fashion marketplace: a Nuxt 2 PWA storefront with Paystack, a Vuetify admin, an Express and MongoDB API, and a Sharp-based media service.', href: 'https://outfit.ng' },
   { name: 'Halogen Group', text: 'Corporate site for West Africa’s largest integrated security provider, with an interactive coverage map. Next.js.' },
   { name: 'Toviri admin', text: 'Admin dashboard for a travel-tech platform: users, trips, live SOS alerts, subscriptions. Next.js, TanStack, Zustand.' },
