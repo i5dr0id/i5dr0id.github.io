@@ -45,9 +45,9 @@ export const work: CaseStudy[] = [
     diff: {
       header: 'customer app, admin dashboard, stablecoin service',
       lines: [
-        ['-', 'Angular 6 customer app'],
+        ['-', 'Angular 16 customer app'],
         ['+', 'React 19, six weeks, feature parity'],
-        ['-', 'Angular 6 admin dashboard, 18 modules'],
+        ['-', 'Angular 14 admin dashboard, 18 modules'],
         ['+', 'React 19, five weeks'],
         ['-', 'NestJS stablecoin service'],
         ['+', 'Go (Fiber) with the complete send and receive flow'],
@@ -66,8 +66,8 @@ export const work: CaseStudy[] = [
           'Three migrations in six months, each on a product with paying users and a compliance team watching.',
         ],
         bullets: [
-          'The customer-facing application, from Angular 6 to React 19 in six weeks with feature parity: authentication, KYC and compliance, wallets, transactions, virtual cards and accounts, beneficiaries, bulk payments, stablecoin, developer keys and webhooks.',
-          'The internal operations dashboard, 18 modules for the ops, compliance and finance teams, from Angular 6 to React in five weeks.',
+          'The customer-facing application, from Angular 16 to React 19 in six weeks with feature parity: authentication, KYC and compliance, wallets, transactions, virtual cards and accounts, beneficiaries, bulk payments, stablecoin, developer keys and webhooks.',
+          'The internal operations dashboard, 18 modules for the ops, compliance and finance teams, from Angular 14 to React in five weeks.',
           'The stablecoin payment service, from NestJS to Go, delivering the complete send and receive flow from deposit-address generation through provider callbacks, plus its React integration.',
           'USD virtual-account creation, and the KYC and compliance onboarding defects that were blocking customers.',
           'Production incident investigation across fiat and stablecoin rails, traced from the UI through the Go services to provider webhooks.',
@@ -632,6 +632,52 @@ export const work: CaseStudy[] = [
     ],
     featured: false,
   },
+  {
+    slug: 'oxbridge',
+    title: 'Procurement for oil and gas engineering teams',
+    client: 'Oxbridge Tech Advanced Systems',
+    year: '2017 to 2018',
+    role: 'Software engineer',
+    deck: 'A procurement and materials platform: requisitions with endorse-and-approve chains, RFPs and bids, evaluation and award, purchase orders, vendors and warehouse stock.',
+    stack: ['Vue 2.5', 'Vuex', 'Vue Router', 'Element UI', 'Buefy', 'Pug', 'Sass', 'Chart.js', 'Node.js', 'Express', 'Sequelize', 'PostgreSQL', 'Redis', 'Passport', 'JWT', 'AWS S3', 'AWS SES'],
+    shots: [
+      { src: '/work/oxbridge/requisitions-list.webp', device: 'desktop', alt: 'Oxbridge purchasing management screen listing requisitions with code, buyer, material count, delivery site, dates and status', caption: 'Requisition processing: a sortable, filterable list with approval status icons.' },
+      { src: '/work/oxbridge/requisition-overview.webp', device: 'desktop', alt: 'Requisition review page with endorse, approve, hold and reject actions, workflow tabs from overview to award, and a materials table', caption: 'Requisition review: the full sourcing workflow, from instructions to bidders to bid analysis and award.' },
+      { src: '/work/oxbridge/requisition-approval-chain.webp', device: 'desktop', alt: 'Approval Status tab showing an endorser and two approvers connected by progress lines, with Add New Personnel and Issue RFP buttons', caption: 'Configurable approval chain: drag to reorder endorsers and approvers before issuing the RFP.' },
+      { src: '/work/oxbridge/vendors-list.webp', device: 'desktop', alt: 'Vendor management table listing suppliers with vendor ID, contact person, email, city and state', caption: 'Vendor catalogue with search, filters, CSV import and vendor creation (sample data).' },
+    ],
+    diff: {
+      header: 'from requisition to award',
+      lines: [
+        ['+', 'requisitions with configurable endorse, approve, hold and reject chains'],
+        ['+', 'RFPs, instructions to bidders, technical and commercial bids, evaluation and award'],
+        ['+', 'purchase orders, contracts, vendors, inventory, transfers and shipping'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Context',
+        paragraphs: [
+          'Oxbridge Tech Advanced Systems built software for procurement teams in oil and gas and engineering, where a single requisition passes through several people and a formal bidding process before anything is bought.',
+        ],
+      },
+      {
+        heading: 'The platform',
+        paragraphs: ['A Vue single-page app on an Express, Sequelize and PostgreSQL API, organised per organisation:'],
+        bullets: [
+          'Requisitions (RFP and RFQ) with an approval chain that can be reordered before the RFP is issued.',
+          'Instructions to bidders, technical and commercial bid documents, vendor invitations and responses, bid evaluation, bid analysis and award.',
+          'Purchase orders, customs duties, contracts and revisions.',
+          'Vendor management with a catalogue, CSV import and vendor creation, and materials management: inventory, bins, transfers, expediting and shipping.',
+        ],
+      },
+      {
+        heading: 'Screenshots',
+        paragraphs: ['The 2018 build, run locally against a mock API with invented requisitions, vendors and approvers.'],
+      },
+    ],
+    featured: false,
+  },
 ]
 
 /** Smaller pieces that get a line, not a page. */
@@ -648,5 +694,7 @@ export const moreWork: { name: string; text: string; href?: string; page?: strin
   { name: 'Blazesoft Studio', text: 'Figma-driven company site with a contact-form mail API. Next.js 15.', href: 'https://blazesoftstudio.com', page: 'blazesoft' },
   { name: 'Enthronement Assembly', text: 'Church website with ministries, messages, giving and a member portal.', href: 'https://enthronementassembly.org' },
   { name: 'Spicy Pickle', text: 'A 2018 progressive web app for a Lagos salad and juice kitchen: photo menus, cart and checkout. Vue, Quasar, Workbox, Cordova.', page: 'spicy-pickle' },
+  { name: 'PS4 package browser', text: 'A self-hosted Flask app for a home media server: reads package feeds, caches cover art, queues downloads through aria2 with progress and disk-usage tracking, and sends installs to a console on the local network. Python.' },
+  { name: 'Oxbridge', text: 'Procurement for oil and gas engineering teams: requisitions, approval chains, bids, purchase orders and vendors. Vue, Express, PostgreSQL.', page: 'oxbridge' },
   { name: 'Kafene', text: 'Customer, merchant and admin dashboards for a New York lease-to-own financing platform, in partnership through Enyata. Nuxt, Vuetify, Aurelia.' },
 ]

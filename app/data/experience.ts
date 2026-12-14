@@ -26,7 +26,7 @@ export const experience: Role[] = [
     start: 2026,
     where: 'Cross-border payments, remote',
     summary:
-      'Led the stablecoin service migration from NestJS to Go and rebuilt the customer and admin applications from Angular 6 to React 19. Owned production incidents across fiat and stablecoin rails.',
+      'Led the stablecoin service migration from NestJS to Go and rebuilt the customer and admin applications from Angular (16 and 14) to React 19. Owned production incidents across fiat and stablecoin rails.',
     work: 'brails',
   },
   {

@@ -21,7 +21,7 @@ export const heroDiff = {
     {
       header: 'Brails, 2026',
       lines: [
-        ['-', 'Angular 6 customer app'],
+        ['-', 'Angular 16 customer app'],
         ['+', 'React 19, rebuilt in six weeks with feature parity'],
         ['-', 'NestJS stablecoin service'],
         ['+', 'Go (Fiber), complete send and receive flow'],
