@@ -248,7 +248,7 @@ export const work: CaseStudy[] = [
       {
         heading: 'Outcome',
         paragraphs: [
-          'Downloads, storage and billing stopped generating support tickets. The retainer has run for five years. Along the way I contributed documentation and pull requests to the Vue.js and Pinia ecosystems.',
+          'Downloads, storage and billing stopped generating support tickets. The retainer has run for five years. Along the way I had pull requests merged into the Vue.js docs, Pinia and Vue Router repositories, mostly for Vue Mastery banners and links.',
         ],
       },
     ],

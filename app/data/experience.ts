@@ -22,7 +22,7 @@ export const experience: Role[] = [
   {
     company: 'Brails',
     title: 'Full-stack software engineer, contract',
-    period: 'Jan to Jun 2026',
+    period: 'Jan to Dec 2026',
     start: 2026,
     where: 'Cross-border payments, remote',
     summary:
