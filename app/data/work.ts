@@ -94,7 +94,7 @@ export const work: CaseStudy[] = [
     title: 'Two shops online, from the logo to the checkout',
     client: 'CrochetKids NG and Crochet Shop NG',
     year: '2026',
-    role: 'Founder and engineer, everything',
+    role: 'Brand and full-stack engineer',
     deck: 'Brand, two websites, an owner dashboard and a design-your-own customiser with WhatsApp, email and Paystack checkout for two handmade-crochet brands, on Cloudflare Workers.',
     stack: ['Cloudflare Workers', 'Workers KV', 'D1', 'HTMLRewriter', 'JavaScript', 'SVG', 'Paystack', 'Resend', 'Zoho Mail', 'Python', 'ImageMagick', 'ffmpeg', 'Headless Chrome'],
     link: { label: 'crochetkids.ng', href: 'https://crochetkids.ng' },
