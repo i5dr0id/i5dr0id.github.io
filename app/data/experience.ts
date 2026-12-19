@@ -69,6 +69,15 @@ export const experience: Role[] = [
     work: 'vue-mastery',
   },
   {
+    company: 'Kafene Inc.',
+    title: 'Frontend engineer, via Enyata',
+    period: 'Aug 2019 to Oct 2020',
+    start: 2019,
+    where: 'Lease-to-own financing, remote',
+    summary:
+      'Engineered about 40% of the new admin, merchant and customer dashboard features for a lease-to-own financing platform, fixed about 90% of customer bugs, and led a team of 7 for a product with 30,000+ users. Vue, TypeScript, Vuetify, Storybook, Vuex/Pinia, Node, Express, PostgreSQL, AWS, Docker and Jenkins.',
+  },
+  {
     company: 'Enyata',
     title: 'Software engineer, then technical team lead',
     period: 'Jul 2019 to Nov 2021',
