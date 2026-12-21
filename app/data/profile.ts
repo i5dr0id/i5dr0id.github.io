@@ -6,6 +6,7 @@ export const profile = {
   email: 'israelugbodaga@gmail.com',
   github: 'https://github.com/i5dr0id',
   linkedin: 'https://linkedin.com/in/israelugbodaga',
+  spotify: 'https://open.spotify.com/playlist/2UFK4a8xHOJRtTmHZg7HUE',
   resume: 'https://docs.google.com/document/d/e/2PACX-1vTqMOFc_2dBUQ2EZ6LlTGgzBR7i6EnHZSlyQubo2lgU1y1N2tMGz24ffyqo7-2TzCQ9YeJFgiEwAsrJ/pub',
   site: 'https://i5dr0id.github.io',
   headline: 'I move production systems between frameworks and languages, with the users still on them.',

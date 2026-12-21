@@ -30,6 +30,7 @@ const featured = work.filter((w) => w.featured)
           <a :href="`mailto:${profile.email}`">{{ profile.email }}</a>
           <a :href="profile.github" target="_blank" rel="noopener">GitHub</a>
           <a :href="profile.linkedin" target="_blank" rel="noopener">LinkedIn</a>
+          <a :href="profile.spotify" target="_blank" rel="noopener">Spotify</a>
         </p>
       </div>
       <DiffBlock :from="heroDiff.from" :to="heroDiff.to" :hunks="heroDiff.hunks" reveal />
@@ -93,6 +94,7 @@ const featured = work.filter((w) => w.featured)
             <a :href="`mailto:${profile.email}`">{{ profile.email }}</a>
             <a :href="profile.resume" target="_blank" rel="noopener">Résumé</a>
             <a :href="profile.linkedin" target="_blank" rel="noopener">LinkedIn</a>
+            <a :href="profile.spotify" target="_blank" rel="noopener">Spotify</a>
             <a :href="profile.github" target="_blank" rel="noopener">GitHub</a>
           </p>
         </div>

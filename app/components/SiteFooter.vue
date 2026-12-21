@@ -9,6 +9,7 @@ const year = new Date().getFullYear()
     <a :href="`mailto:${profile.email}`" class="hover:text-ink">{{ profile.email }}</a>
     <a :href="profile.github" target="_blank" rel="noopener" class="hover:text-ink">GitHub</a>
     <a :href="profile.linkedin" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a>
+    <a :href="profile.spotify" target="_blank" rel="noopener" class="hover:text-ink">Spotify</a>
     <a href="https://github.com/i5dr0id/i5dr0id.github.io" target="_blank" rel="noopener" class="hover:text-ink">Source for this site</a>
   </footer>
 </template>
